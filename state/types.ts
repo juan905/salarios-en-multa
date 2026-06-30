@@ -1,8 +1,13 @@
 export interface Infraccion {
   id: number
   descripcion: string
-  categoria: 'A' | 'B' | 'C' | 'D'
+  categoria: 'A' | 'B' | 'C' | 'D' | 'E' | 'F' | 'G' | 'H' | 'I'
   valorSmdlv: number
+  valorUvb?: number
+  inmovilizacion?: boolean
+  precioPesos?: number
+  codigoReal?: string
+  codigoDescripcion?: string
   norma: string
   explicacion: string
 }
